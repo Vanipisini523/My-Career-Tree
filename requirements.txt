@@ -1,0 +1,19 @@
+# Python Machine Learning Dependencies ONLY
+# Install with: pip install -r requirements.txt (in machine model directory)
+
+# Core ML Libraries
+flask==3.0.0
+pandas==2.1.4
+numpy==1.24.3
+scikit-learn==1.3.2
+
+# Additional Python ML Libraries (Optional but Recommended)
+jupyter==1.0.0
+matplotlib==3.8.2
+seaborn==0.13.0
+plotly==5.17.0
+joblib==1.3.2
+
+# Node.js dependencies are in package.json files
+# Frontend: package.json (root directory)
+# Backend: backend/package.json (backend directory)
